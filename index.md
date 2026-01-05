@@ -181,7 +181,9 @@ YouTubeLiveコメントでマウスやキーボード操作を行うソフトウ
 
 ## [Japanese Office / 坪倉仮想事務所](https://vrchat.com/home/world/wrld_5ca27077-273a-4e27-818c-a13cd2bceb90)
 
-<div class="iframe-responsive"><iframe width="832" height="468" src="https://www.youtube.com/embed/FH7H3WnRLkg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="iframe-responsive">
+<iframe width="832" height="468" src="https://www.youtube-nocookie.com/embed/FH7H3WnRLkg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## [坪倉家 | Tsubokura's Home](https://vrchat.com/home/world/wrld_28e96571-5447-4ce4-9b01-0a812da7426b)
 
